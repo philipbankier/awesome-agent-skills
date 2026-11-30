@@ -42,6 +42,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 ### Domain-Specific
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
+- [SocialMediaScraper Skills](https://github.com/aistudio12/socialmediascraper-skills) - 20 MIT social-media research workflows; customer-key data API is paid. [Website](https://socialmediascraper.org/). ![GitHub stars](https://img.shields.io/github/stars/aistudio12/socialmediascraper-skills)
 
 ### Collections
 
