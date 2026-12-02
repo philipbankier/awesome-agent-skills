@@ -42,6 +42,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 ### Domain-Specific
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
+- [ViralForge](https://github.com/fendouai/ViralForge/tree/main/skills/viralforge) - Analyze local video structure and export editable projects via CLI and MCP. ![GitHub stars](https://img.shields.io/github/stars/fendouai/ViralForge)
 
 ### Collections
 
