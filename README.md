@@ -41,6 +41,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 
 ### Domain-Specific
 
+- [Giky API Visual Planner](https://github.com/shisan12323/giky-api-visual-planner) - Gemini CLI workflows for planning campaign images and short clips with the public Giky API model catalog. ![GitHub stars](https://img.shields.io/github/stars/shisan12323/giky-api-visual-planner)
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
 
 ### Collections
