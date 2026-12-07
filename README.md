@@ -43,7 +43,6 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
 
-
 - [skill-md-quick-security-check](https://github.com/yuanqingsong2024/skill-md-quick-security-check) - Fast five-pattern security check on a third-party SKILL.md before you install it. ![GitHub stars](https://img.shields.io/github/stars/yuanqingsong2024/skill-md-quick-security-check)
 - [SKILL.md Validator](https://skillmdvalidator.com) - Free, browser-only validator and safety checker for Agent Skills SKILL.md files. Your file never leaves your browser. ![GitHub stars](https://img.shields.io/github/stars/yuanqingsong2024/skillmd-validator)
   ### Collections
