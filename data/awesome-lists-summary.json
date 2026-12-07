@@ -1,5 +1,5 @@
 {
-  "lastSync": "2026-10-24T09:51:36.290Z",
+  "lastSync": "2026-12-07T17:37:00.316Z",
   "sources": [
     "punkpeye-awesome-mcp-servers",
     "composio-awesome-claude-skills",
@@ -13,26 +13,26 @@
     "awesome-gemini-cli",
     "kdense-claude-scientific-skills"
   ],
-  "totalEntries": 5174,
+  "totalEntries": 5728,
   "byCategory": {
-    "mcp-server": 4630,
-    "agent-skill": 291,
+    "mcp-server": 5068,
+    "agent-skill": 296,
     "cursor-rule": 6,
     "openclaw-skill": 4,
     "copilot-extension": 1,
-    "gemini-extension": 242
+    "gemini-extension": 353
   },
   "bySource": {
-    "punkpeye-awesome-mcp-servers": 4625,
+    "punkpeye-awesome-mcp-servers": 5063,
     "composio-awesome-claude-skills": 50,
     "voltagent-awesome-agent-skills": 2,
     "patrickjs-awesome-cursorrules": 6,
-    "hesreallyhim-awesome-claude-code": 233,
+    "hesreallyhim-awesome-claude-code": 237,
     "appcypher-awesome-mcp-servers": 5,
     "voltagent-awesome-openclaw-skills": 4,
-    "antigravity-awesome-skills": 5,
+    "antigravity-awesome-skills": 6,
     "github-awesome-copilot": 1,
-    "awesome-gemini-cli": 242,
+    "awesome-gemini-cli": 353,
     "kdense-claude-scientific-skills": 1
   }
 }
