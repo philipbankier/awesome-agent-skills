@@ -37,6 +37,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 
 - [anthropics/skills](https://github.com/anthropics/skills) - Official Agent Skills spec + reference skills. ![GitHub stars](https://img.shields.io/github/stars/anthropics/skills)
 - [OpenAI Codex CLI Skills](https://developers.openai.com/codex/skills/) - Official Codex skills page (same SKILL.md format).
+- [klingai-tech/skills](https://github.com/klingai-tech/skills) - Official Kling AI cross-platform skills and plugin; connects to Kling MCP for image and video generation.
 - [agentskills.io](https://agentskills.io) - Community spec site covering cross-platform compatibility. ![GitHub stars](https://img.shields.io/github/stars/agentskills/agentskills)
 
 ### Domain-Specific
