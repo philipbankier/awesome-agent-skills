@@ -42,6 +42,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 ### Domain-Specific
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
+- [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) - Official MIT `SKILL.md` (`skills/imba-agent/SKILL.md`), Claude Code plugin, and MCP server for prepaid virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and ~20,000 gift cards. ![GitHub stars](https://img.shields.io/github/stars/IMBAwallet/agent-mcp)
 
 ### Collections
 
