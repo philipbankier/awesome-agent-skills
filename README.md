@@ -42,6 +42,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 ### Domain-Specific
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
+- [humanpen/humanpen-skill](https://github.com/humanpen/humanpen-skill) - Native DOCX/PPTX rewrite in place (incl. Arabic); Agent Skills / Claude Code. ![GitHub stars](https://img.shields.io/github/stars/humanpen/humanpen-skill)
 
 ### Collections
 
