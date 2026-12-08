@@ -42,6 +42,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 ### Domain-Specific
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
+- [mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) - MIT-licensed Agent Skills for building and debugging browser-based Three.js apps, GLB viewers, and 3D asset workflows with Mint MCP. ![GitHub stars](https://img.shields.io/github/stars/mintdotgg/mint-threejs-skills)
 
 ### Collections
 
