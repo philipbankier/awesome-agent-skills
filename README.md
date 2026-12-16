@@ -41,6 +41,8 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 
 ### Domain-Specific
 
+- [Mary4Beauty](https://mary4.beauty/skills/mary4beauty/SKILL.md) - Official studio information, treatments, prices, and directions. ![GitHub stars](https://img.shields.io/github/stars/Mary4Beauty/mary4beauty-skills)
+
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
 
 ### Collections
