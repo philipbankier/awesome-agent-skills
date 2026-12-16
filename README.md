@@ -42,6 +42,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 ### Domain-Specific
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
+- [TTNAN/quark-skill](https://github.com/TTNAN/quark-skill) - Search PanSou and save Quark cloud drive share links via the official Quark skill. ![GitHub stars](https://img.shields.io/github/stars/TTNAN/quark-skill)
 
 ### Collections
 
