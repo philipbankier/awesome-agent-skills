@@ -42,6 +42,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 ### Domain-Specific
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - Free, open-source GTM skills for AI agents: prospect lists, contact enrichment and verification, account research. ![GitHub stars](https://img.shields.io/github/stars/leadsets/leadsets-skills)
 
 ### Collections
 
