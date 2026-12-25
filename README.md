@@ -42,6 +42,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 ### Domain-Specific
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
+- [neougc/agent-skills](https://github.com/neougc/agent-skills) - MIT Agent Skills for live 15-model AI video pricing, ad formulas, and video remakes. ![GitHub stars](https://img.shields.io/github/stars/neougc/agent-skills)
 
 ### Collections
 
