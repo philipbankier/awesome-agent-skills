@@ -57,6 +57,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 
 - [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) - Comprehensive Claude Code ecosystem: skills, hooks, slash-commands, plugins. ![GitHub stars](https://img.shields.io/github/stars/hesreallyhim/awesome-claude-code)
 - [jqueryscript/awesome-claude-code](https://github.com/jqueryscript/awesome-claude-code) - IDE integrations, frameworks, resources. ![GitHub stars](https://img.shields.io/github/stars/jqueryscript/awesome-claude-code)
+- [Alook SKILL.md Generator & Linter](https://alook.ai/tools/skill-md-generator) - Free browser-local builder and frontmatter validator for creating portable `SKILL.md` agent skills across Claude Code and Codex.
 
 ---
 
