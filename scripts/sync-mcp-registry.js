@@ -18,15 +18,37 @@ function fetch(url) {
         return fetch(res.headers.location).then(resolve, reject);
       }
       if (res.statusCode !== 200) {
-        return reject(new Error(`HTTP ${res.statusCode} for ${url}`));
+        res.resume();
+        const error = new Error(`HTTP ${res.statusCode} for ${url}`);
+        error.status = res.statusCode;
+        error.retryAfter = res.headers?.['retry-after'];
+        return reject(error);
       }
       let data = '';
+      res.on('error', reject);
       res.on('data', (chunk) => data += chunk);
       res.on('end', () => resolve(data));
     });
     req.on('error', reject);
     req.setTimeout(30000, () => { req.destroy(); reject(new Error('timeout')); });
   });
+}
+
+async function fetchPage(url) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return JSON.parse(await fetch(url));
+    } catch (err) {
+      const transient = !err.status || err.status === 429 || err.status >= 500;
+      if (!transient || attempt >= 3) throw err;
+      const seconds = Number(err.retryAfter);
+      const wait = Number.isFinite(seconds) ? seconds * 1000 : Date.parse(err.retryAfter) - Date.now();
+      const delay = Math.max(1000 * attempt, wait || 0);
+      if (delay > 30000) throw err;
+      console.warn(`  ${err.message}. Retrying in ${delay}ms`);
+      await new Promise(resolve => setTimeout(resolve, delay));
+    }
+  }
 }
 
 async function main() {
@@ -39,85 +61,32 @@ async function main() {
   // Official API is v0.1 — paginated, 100 per page
   const BASE_URL = 'https://registry.modelcontextprotocol.io/v0.1/servers';
   const allServers = [];
+  const seen = new Set();
   let cursor = null;
   let page = 0;
 
   while (true) {
     const url = cursor ? `${BASE_URL}?limit=100&cursor=${encodeURIComponent(cursor)}` : `${BASE_URL}?limit=100`;
-    let data;
-    try {
-      const raw = await fetch(url);
-      data = JSON.parse(raw);
-    } catch (err) {
-      if (page === 0) {
-        console.error(`  Failed to reach registry API: ${err.message}`);
-        break;
-      }
-      break; // done paginating
-    }
-
-    const servers = data.servers || data.items || (Array.isArray(data) ? data : []);
-    if (servers.length === 0) break;
+    const data = await fetchPage(url);
+    const servers = data?.servers ?? data?.items ?? data;
+    if (!Array.isArray(servers)) throw new Error(`Invalid registry page ${page + 1}`);
 
     allServers.push(...servers);
     page++;
     console.log(`  Page ${page}: ${servers.length} servers (total: ${allServers.length})`);
 
     // Cursor is in metadata.nextCursor
-    const meta = data.metadata || {};
-    cursor = meta.nextCursor || data.cursor || data.next_cursor || data.nextCursor;
-    if (!cursor) break;
-  }
-
-  const endpoints = []; // kept for fallback logic below
-  let registryData = allServers.length > 0 ? allServers : null;
-
-  if (!registryData) {
-    console.log('  Could not reach MCP registry API. Falling back to GitHub repo parsing.');
-
-    // Fallback: parse the registry GitHub repo
-    try {
-      const readmeUrl = 'https://raw.githubusercontent.com/modelcontextprotocol/registry/main/README.md';
-      const readme = await fetch(readmeUrl);
-      console.log(`  Fetched registry README (${readme.length} bytes)`);
-
-      // Parse any structured data from the readme
-      const entries = [];
-      const linkPattern = /\[([^\]]+)\]\(([^)]+)\)/g;
-      let match;
-      while ((match = linkPattern.exec(readme)) !== null) {
-        const [, name, url] = match;
-        if (url.includes('github.com') && !url.includes('modelcontextprotocol')) {
-          const ghMatch = url.match(/github\.com\/([^/]+)\/([^/]+)/);
-          if (ghMatch) {
-            entries.push({
-              id: `${ghMatch[1]}/${ghMatch[2]}`.toLowerCase(),
-              name: name.trim(),
-              url: url.trim(),
-              category: 'mcp-server',
-              platforms: ['claude-code', 'codex-cli', 'cursor', 'windsurf', 'gemini-cli'],
-              source: 'mcp-registry',
-              githubOwner: ghMatch[1],
-              githubRepo: ghMatch[2].replace(/[#?].*/, ''),
-              stars: null,
-              lastUpdated: new Date().toISOString(),
-            });
-          }
-        }
-      }
-
-      console.log(`  Parsed ${entries.length} entries from registry README`);
-      fs.writeFileSync(path.join(DATA_DIR, 'mcp-registry.json'), JSON.stringify(entries, null, 2));
-    } catch (err) {
-      console.error(`  Failed to parse registry: ${err.message}`);
+    cursor = data.metadata?.nextCursor ?? data.cursor ?? data.next_cursor ?? data.nextCursor;
+    if (cursor == null || cursor === '') break;
+    if (typeof cursor !== 'string' || seen.has(cursor)) {
+      throw new Error(`Invalid or repeated cursor on page ${page}`);
     }
-    return;
+    seen.add(cursor);
   }
 
-  // Process API response — each item has { server: {...}, _meta: {...} }
-  const entries = Array.isArray(registryData) ? registryData : [];
+  if (!allServers.length) throw new Error('Registry returned no servers');
 
-  const normalized = entries.map(item => {
+  const normalized = allServers.map(item => {
     const s = item.server || item;
     const repoUrl = (s.repository && s.repository.url) || s.url || s.homepage || '';
     const ghMatch = repoUrl.match(/github\.com\/([^/]+)\/([^/]+)/);
