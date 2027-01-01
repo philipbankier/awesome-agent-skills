@@ -41,6 +41,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 
 ### Domain-Specific
 
+- [flagos-ai/skills](https://github.com/flagos-ai/skills) - 12 GPU and AI infrastructure skills for kernel generation, model migration, verification, and benchmarking. ![GitHub stars](https://img.shields.io/github/stars/flagos-ai/skills)
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
 
 ### Collections
