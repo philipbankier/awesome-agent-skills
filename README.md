@@ -42,6 +42,7 @@ The [Agent Skills spec](https://github.com/anthropics/skills) is the emerging cr
 ### Domain-Specific
 
 - [K-Dense-AI/claude-scientific-skills](https://github.com/K-Dense-AI/claude-scientific-skills) - Ready-to-use skills for research, science, engineering, analysis, finance and writing. ![GitHub stars](https://img.shields.io/github/stars/K-Dense-AI/claude-scientific-skills)
+- [SpaceCorps/Space3d](https://github.com/SpaceCorps/Space3d/tree/main/src/integrations/claude-code/skills/space3d-game) - Build Rust games in Claude Code and test them with scripted input and reference screenshots. ![GitHub stars](https://img.shields.io/github/stars/SpaceCorps/Space3d)
 
 ### Collections
 
